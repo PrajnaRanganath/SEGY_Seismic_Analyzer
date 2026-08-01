@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# MATLAB
+*.asv
+*.m~
+slprj/
+
+# Data artifacts (generated, not source)
+data/*.sgy
+data/*.segy
+data/*.mat
+*.mat
+!data/synthetic_gen.py
+
+# Output plots
+*.png
+*.pdf
+!docs/**/*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
