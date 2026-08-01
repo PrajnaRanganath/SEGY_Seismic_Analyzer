@@ -82,6 +82,7 @@ Visualization & Comparison
 
 <br>
 
+
 ## Modules
 
 ### Python
@@ -175,6 +176,14 @@ The pipeline produces:
 * `instantaneous_attributes.png`
 
 These outputs provide a complete overview of data quality, processing performance, and extracted seismic attributes.
+
+<br>
+<p align="center">
+  <img width="400" alt="Synthetic shot gather" src="https://github.com/user-attachments/assets/d239f997-9904-4220-ab62-f813dc09e1b5" />
+</p>
+<p align="center">
+  <em>Reflectors (hyperbolic moveout) crossed by ground-roll noise (linear moveout) — the separation the F-K filter exploits.</em>
+</p>
 
 <br>
 
