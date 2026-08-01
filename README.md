@@ -11,11 +11,11 @@ The toolkit includes a synthetic data generator, allowing the complete pipeline 
 * Read and parse SEG-Y seismic gathers
 * Automatic quality control and diagnostics
 
-  * Dead trace detection
-  * Noisy/spiky trace detection
-  * Dominant frequency estimation
-  * Bandwidth and SNR analysis
-  * Geometry validation
+  - Dead trace detection
+  - Noisy/spiky trace detection
+  - Dominant frequency estimation
+  - Bandwidth and SNR analysis
+  - Geometry validation
 * Synthetic SEG-Y data generation for testing
 * Export seismic gathers to MATLAB
 * Frequency–wavenumber (F-K) filtering for coherent noise attenuation
@@ -27,7 +27,7 @@ The toolkit includes a synthetic data generator, allowing the complete pipeline 
   * Instantaneous frequency
 * Before/after visualization of processing results
 
----
+<br>
 
 ## Repository Structure
 
@@ -51,7 +51,7 @@ Seismic-SEGY-Toolkit/
 └── requirements.txt
 ```
 
----
+<br>
 
 ## Processing Workflow
 
@@ -80,47 +80,39 @@ Instantaneous Attributes
 Visualization & Comparison
 ```
 
----
+<br>
 
 ## Modules
 
 ### Python
 
-**`synthetic_gen.py`**
-
+**`synthetic_gen.py`:**
 Generates a realistic synthetic SEG-Y shot gather containing hyperbolic reflection events, ground-roll noise, and random noise for testing the complete workflow.
 
-**`segy_loader.py`**
-
+**`segy_loader.py`:**
 Loads SEG-Y files into a structured gather object containing traces, sampling interval, offsets, and acquisition geometry.
 
-**`qc.py`**
-
+**`qc.py`:**
 Performs automated quality control by identifying abnormal traces, estimating spectral characteristics, computing SNR, and validating acquisition geometry.
 
-**`viz.py`**
-
+**`viz.py`:**
 Provides seismic visualization utilities including variable-density displays, wiggle plots, F-K spectra, and instantaneous attribute panels.
 
-**`pipeline.py`**
-
+**`pipeline.py`:**
 Coordinates the complete workflow by exporting data to MATLAB and generating comparison figures after processing.
 
 ### MATLAB
 
-**`fk_filter.m`**
-
+**`fk_filter.m`:**
 Suppresses coherent low-velocity noise using a tapered velocity-fan filter in the frequency–wavenumber domain.
 
-**`sparse_deconv.m`**
-
+**`sparse_deconv.m`:**
 Implements sparse-spike deconvolution using the FISTA optimization algorithm to recover high-resolution reflectivity.
 
-**`instantaneous_attrs.m`**
-
+**`instantaneous_attrs.m`:**
 Computes Hilbert-transform-based seismic attributes including envelope, instantaneous phase, and instantaneous frequency.
 
----
+<br>
 
 ## Quick Start
 
@@ -170,7 +162,7 @@ Generate the final comparison figures:
 python pipeline.py visualize ../gather_processed.mat ../data/synthetic_shot.sgy
 ```
 
----
+<br>
 
 ## Output
 
@@ -184,7 +176,7 @@ The pipeline produces:
 
 These outputs provide a complete overview of data quality, processing performance, and extracted seismic attributes.
 
----
+<br>
 
 ## Technologies
 
