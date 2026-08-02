@@ -1,4 +1,4 @@
-# Seismic SEG-Y Toolkit
+# SEG-Y Seismic Analyzer
 
 A lightweight seismic data processing toolkit for **loading, quality controlling, processing, and visualizing SEG-Y datasets**. The project combines **Python** for data handling, diagnostics, and visualization with **MATLAB** for advanced digital signal processing, providing a simple end-to-end workflow for seismic shot gathers.
 
