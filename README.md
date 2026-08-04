@@ -32,7 +32,7 @@ The toolkit includes a synthetic data generator, allowing the complete pipeline 
 ## Repository Structure
 
 ```text
-Seismic-SEGY-Toolkit/
+SEGY_Seismic_Analyzer/
 │
 ├── data/
 │   └── synthetic_gen.py          # Generate synthetic SEG-Y shot gather
